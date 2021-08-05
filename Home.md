@@ -6,8 +6,11 @@ Il propose simplement un embryon de méthodologie qui permet de faire quelques m
 La structure de ce wiki est la suivante:
 
 - la [présente page](https://github.com/DadoooR3/bayou_badou/wiki) d'introduction donne un aperçu du contenu du wiki
-- la page 2 contient une reçette de cuisine pour l'utilisation de git pour un projet comprenant le développement d'une application avec:
+- la [deuxième page](https://github.com/DadoooR3/bayou_badou/wiki/Principes-d'utilisation-de-GIT) contient une proposition d'utilisation de 
+git pour un projet comprenant le développement d'une application comprenant:
 
-- le suivi du développement de fonctionnalités
-- les tags de releases
-- le suivi des 
+- une branche "main" contenant le code fonctionnel de l'application
+- une branche "develop" contenant 3 types de sous-branches
+  - un type dédié aux développement de fonctionnalités ("features")
+  - un type dédié à la mise en route de versions de l'application ("releases") 
+  - un type dédié à la correction de bogues ("
